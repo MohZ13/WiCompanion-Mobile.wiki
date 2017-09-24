@@ -39,6 +39,8 @@
         ![Navigation bar](https://wicompanion.000webhostapp.com/wc-mobile-nav.png)
 
 ### 3. Start using Keyboard, Command and Mouse features...
+Don't forget to visit wiki page containing [Available keys and Commands](https://github.com/MohZ13/WiCompanion-Mobile/wiki/Available-Keys-and-Commands)
+
 Screenshots of mobile app...
 
 ![Keyboard first tab](https://wicompanion.000webhostapp.com/wc-mobile-kb1.png)
