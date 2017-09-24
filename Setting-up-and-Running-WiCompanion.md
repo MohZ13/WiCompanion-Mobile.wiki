@@ -24,6 +24,7 @@
         ![WiCompanion.exe path image](https://wicompanion.000webhostapp.com/wc-pc-exe.png)
 
    * Once started, it will look like...
+   * It will ask for Firewall permissions. Give it both public and private network permissions else it will not work.
 
         ![WiCompanion PC image](https://wicompanion.000webhostapp.com/wc-pc-server.png)
 
