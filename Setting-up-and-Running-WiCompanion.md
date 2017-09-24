@@ -14,7 +14,8 @@
 3. If you have downloaded **WiCompanion.zip** then unzip it.
 
 # Start using it
-### 1. Start WiCompanion on you pc
+### 1. Make sure that your PC and Android device are on the same network. (PC connected to the hotspot of mobile will also work.)
+### 2. Start WiCompanion on you pc
    * If you have **WiCompanion.jar** execute file displayed in image
 
         ![WiCompanion.jar executable image](https://wicompanion.000webhostapp.com/wc-pc-jar.png)
@@ -24,12 +25,12 @@
         ![WiCompanion.exe path image](https://wicompanion.000webhostapp.com/wc-pc-exe.png)
 
    * Once started, it will look like...
-   * It will ask for Firewall permissions. Give it both public and private network permissions else it will not work.
+   * **It will ask for Firewall permissions. Give it both public and private network permissions else it will not work.**
 
         ![WiCompanion PC image](https://wicompanion.000webhostapp.com/wc-pc-server.png)
 
 
-### 2. Open WiCompanion on your Android device
+### 3. Open WiCompanion on your Android device
    * It will look like...
 
         ![WiCompanion mobile app](https://wicompanion.000webhostapp.com/wc-mobile-ip_empty.png)
@@ -39,7 +40,7 @@
         ![Entered IP address in mobile app](https://wicompanion.000webhostapp.com/wc-mobile-ip_filled.png)
         ![Navigation bar](https://wicompanion.000webhostapp.com/wc-mobile-nav.png)
 
-### 3. Start using Keyboard, Command and Mouse features...
+### 4. Start using Keyboard, Command and Mouse features...
 Don't forget to visit wiki page containing [Available keys and Commands](https://github.com/MohZ13/WiCompanion-Mobile/wiki/Available-Keys-and-Commands)
 
 Screenshots of mobile app...
